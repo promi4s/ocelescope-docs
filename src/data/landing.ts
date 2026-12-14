@@ -168,6 +168,11 @@ export const landing = {
 				role: "Industrial Advisor",
 				affiliation: "cylib",
 			},
+			{ name: "Andreas Hense", affiliation: "Hochschule Bonn-Rhein-Sieg" },
+			{
+				name: "Andrea Delgado",
+				affiliation: "Universidad de la República - Montevideo, Uruguay",
+			},
 			{ name: "Boris Wiegand", affiliation: "Dillinger Hüttenwerke" },
 			{ name: "Sander Leemans", affiliation: "BPM - RWTH Aachen" },
 			{
@@ -180,7 +185,7 @@ export const landing = {
 				initials: "NvD",
 				affiliation: "BPM - RWTH Aachen",
 			},
-			{ name: "Philipp Gartz", role: "Contributor" },
+			// { name: "Philipp Gartz", role: "Contributor" },
 		],
 	},
 	resourcesHeading: {
